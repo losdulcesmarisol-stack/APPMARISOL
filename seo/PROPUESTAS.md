@@ -64,6 +64,18 @@ debajo una línea que empiece por `> Marisol:`. Después pulsa **"Commit changes
   Cuenca para regalar. Envío gratis en península desde 60 €.» Y enlazar las 3 cajas desde
   la entrada «Amigo invisible: dulces artesanos» y desde la de regalos para empresas.
 
+- [ ] **[P-20261130-1] Dos páginas nuevas sin descripción ni foto para Google.** Han
+  aparecido «Navidad» (https://dulcesmarisol.es/navidad/) y «Mantecados de obrador»
+  (https://dulcesmarisol.es/mantecados-de-obrador/). Las dos tienen el título muy corto,
+  no tienen descripción y no tienen foto al compartir. Propuesta:
+  - Navidad: título «Dulces de Navidad artesanos de Cuenca | Dulces Marisol»; descripción
+    «Mantecados, rolletes y cajas de Navidad hechos a mano en nuestro obrador de Cuenca.
+    Envío gratis en península desde 60 €.»
+  - Mantecados de obrador: título «Mantecados de obrador artesanos | Dulces Marisol»;
+    descripción «Mantecados manchegos hechos a mano como siempre, con manteca y
+    almendra. Del obrador familiar de Cuenca a tu casa.»
+  En Rank Math pon también una foto (la de la caja o los mantecados) en «Social».
+
 ## Tareas para Marisol (se hacen a mano en el panel; aquí solo se marca cuando estén)
 
 - [ ] **[T-20261109-1] Arreglar el acceso del sistema a WordPress.** Tu servidor

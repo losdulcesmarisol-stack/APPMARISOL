@@ -46,3 +46,5 @@ criterios generales.
 - 2026-11-27: de un día a otro desaparecieron 11 metadescripciones y 2 og:image sin que
   hubiera propuestas aplicadas. Comparar siempre página a página con el día anterior
   (no solo los totales) para detectar retrocesos así.
+- 2026-11-30: si una auditoría queda sin informe (reinicio), el siguiente día se compara
+  con el último JSON que sí tiene informe para no perder cambios.
