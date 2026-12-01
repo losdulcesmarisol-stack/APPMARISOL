@@ -48,3 +48,5 @@ criterios generales.
   (no solo los totales) para detectar retrocesos así.
 - 2026-11-30: si una auditoría queda sin informe (reinicio), el siguiente día se compara
   con el último JSON que sí tiene informe para no perder cambios.
+- 2026-12-01: la auditoría solo mira URLs del sitemap; si una página sale del sitemap
+  (hoy la portada) aparece como «quitada» aunque siga funcionando. Comprobarla a mano.

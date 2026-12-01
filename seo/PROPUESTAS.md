@@ -130,6 +130,12 @@ debajo una línea que empiece por `> Marisol:`. Después pulsa **"Commit changes
   «Conócenos» → pestaña «General» si la descripción sigue escrita. Si no está, dímelo y
   te paso el texto para cada una. También 3 bizcochos tienen ahora menos texto que ayer.
 
+- [ ] **[T-20261201-1] La portada ya no está en el mapa del sitio.** La portada funciona
+  bien, pero desde hoy no aparece en el mapa que Rank Math da a Google
+  (https://dulcesmarisol.es/page-sitemap.xml). Junto con las descripciones perdidas el 27,
+  parece que algo cambió en Rank Math. Revisa en Rank Math → Mapa del sitio → Páginas que
+  la portada no esté excluida. No es grave (Google ya conoce la portada), pero conviene.
+
 ## Aplicadas
 
 - **[P-20261110-1] Página de regalos de Navidad** — resuelta por Marisol el 2026-11-20 con
