@@ -50,3 +50,5 @@ criterios generales.
   con el último JSON que sí tiene informe para no perder cambios.
 - 2026-12-01: la auditoría solo mira URLs del sitemap; si una página sale del sitemap
   (hoy la portada) aparece como «quitada» aunque siga funcionando. Comprobarla a mano.
+- 2026-12-02: Marisol está uniendo páginas parecidas con redirecciones 301 (bien hecho).
+  Antes de proponer cambios en una página, comprobar que no ha sido redirigida.
