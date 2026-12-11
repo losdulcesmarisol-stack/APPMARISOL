@@ -49,7 +49,16 @@ def urls_sitemap():
     urls = []
     idx = get(f"{SITIO}/sitemap_index.xml").text
     for sm in re.findall(r"<loc>(.*?)</loc>", idx):
-        urls += re.findall(r"<loc>(.*?)</loc>", get(sm).text)
+        # Si el cortafuegos o un fallo devuelven una página sin URLs, se espera y se reintenta
+        for intento in range(4):
+            r = get(sm)
+            locs = re.findall(r"<loc>(.*?)</loc>", r.text) if r.status_code == 200 else []
+            if locs:
+                break
+            print(f"  aviso: {sm} respondió {r.status_code} sin URLs; reintento {intento + 1}")
+            time.sleep(15 * (intento + 1))
+        urls += locs
+        time.sleep(2.5)
     # quitar URLs de imágenes que algunos sitemaps incluyen
     return sorted({u for u in urls if not re.search(r"\.(jpe?g|png|webp|gif)$", u, re.I)})
 

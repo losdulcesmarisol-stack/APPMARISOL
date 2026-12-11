@@ -52,3 +52,5 @@ criterios generales.
   (hoy la portada) aparece como «quitada» aunque siga funcionando. Comprobarla a mano.
 - 2026-12-02: Marisol está uniendo páginas parecidas con redirecciones 301 (bien hecho).
   Antes de proponer cambios en una página, comprobar que no ha sido redirigida.
+- 2026-12-11: si la auditoría da muchas menos URLs que el día anterior, primero comprobar
+  los sitemaps a mano: suele ser un bloqueo puntual del cortafuegos, no la web.
