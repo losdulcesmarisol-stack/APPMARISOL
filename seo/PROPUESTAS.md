@@ -64,6 +64,12 @@ debajo una línea que empiece por `> Marisol:`. Después pulsa **"Commit changes
   Cuenca para regalar. Envío gratis en península desde 60 €.» Y enlazar las 3 cajas desde
   la entrada «Amigo invisible: dulces artesanos» y desde la de regalos para empresas.
 
+- [ ] **[P-20261212-1] Acortar el título de la entrada de coquitos.** La entrada nueva
+  https://dulcesmarisol.es/coquitos-de-coco-artesanos/ tiene un título de 70 letras y
+  Google lo corta. Ahora: «Coquitos de coco artesanos, naturales y con chocolate | Dulces
+  Marisol». Propuesta (55): «Coquitos de coco artesanos y con chocolate | Dulces Marisol».
+  Se cambia en Rank Math → «Título SEO» de esa entrada.
+
 ## Tareas para Marisol (se hacen a mano en el panel; aquí solo se marca cuando estén)
 
 - [ ] **[T-20261109-1] Arreglar el acceso del sistema a WordPress.** Tu servidor
